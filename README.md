@@ -1,5 +1,8 @@
 # rc
 
+![GitHub License](https://img.shields.io/github/license/kreier/rc)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/rc)
+
 Remote controlled objects like quadrocopter, rover and robot arms.
 
 ## Quadrocopter F450
