@@ -25,3 +25,7 @@ Start here: **[F450 Documentation Hub](F450/README.md)**
 ![FC and ESC](F450/flightcontroller/wiring_FC_ESC.JPG)
 
 ![STM32F405RGT6](F450/flightcontroller/FC.jpg)
+
+I really hope that Bùi Nam Trung ([github.com/bnt26](https://github.com/bnt26)) will help me finish this quadrocopter. The hardware is almost done!
+
+2026/12/24
